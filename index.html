@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice Viewer</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="invoice-wrapper">
+
+    <div class="invoice-card">
+
+        
+        <div class="invoice-header">
+            <div>
+                <h1>INVOICE</h1>
+                <p id="invoice-date"></p>
+            </div>
+            <div class="company-details">
+                <h2>Disha Enterprises</h2>
+                <p>Pune, India</p>
+                <p>Email: dishapatil@gmail.com</p>
+            </div>
+        </div>
+
+        
+        <div class="customer-section">
+            <h3>Billed To:</h3>
+            <p id="customer-name"></p>
+        </div>
+
+        
+        <table class="invoice-table">
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Price (₹)</th>
+                </tr>
+            </thead>
+            <tbody id="invoice-items">
+                
+            </tbody>
+        </table>
+
+        
+        <div class="total-section">
+            <h2>Total: ₹<span id="total-amount">0</span></h2>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
